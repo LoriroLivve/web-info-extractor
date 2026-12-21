@@ -52,7 +52,9 @@ class WebInfoExtractor:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(prog="web-info-extractor", description="Extract a page title and links.")
+    parser = argparse.ArgumentParser(
+        prog="web-info-extractor", description="Extract a page title and links."
+    )
     parser.add_argument("url", help="URL of the page to inspect")
     args = parser.parse_args()
 

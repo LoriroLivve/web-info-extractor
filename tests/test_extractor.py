@@ -92,9 +92,7 @@ def test_main_success(monkeypatch, capsys):
     captured = capsys.readouterr()
     assert status == 0
     assert captured.out == (
-        "Title: Example Page\n"
-        "Links: 1\n"
-        "- https://example.com/docs\n"
+        "Title: Example Page\nLinks: 1\n- https://example.com/docs\n"
     )
     assert captured.err == ""
 

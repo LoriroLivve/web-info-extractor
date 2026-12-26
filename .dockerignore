@@ -1,0 +1,30 @@
+# Virtual environment: the image builds its own with uv
+.venv/
+
+# Git metadata
+.git/
+.gitignore
+
+# Caches and Python bytecode
+__pycache__/
+*.py[oc]
+.pytest_cache/
+.ruff_cache/
+
+# Build and coverage output
+dist/
+build/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Files not needed in the test image
+.github/
+.vscode/
+.idea/
+AGENTS.md
+.pre-commit-config.yaml
+
+# Local secrets
+.env
+.env.*
